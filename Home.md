@@ -1,6 +1,6 @@
 Tractor is an application that drives test equipment with tests you specify. 
 
-The list of tests and parameter descriptions are located [here](https://github.com/QuantAsylum/Tractor/wiki/Test-Summary-(Auto-Generated)). This is a bit sparse at this point as it's auto created and not all the code for building the documentation is in place yet. 
+The list of tests and parameter descriptions are located [here](https://github.com/QuantAsylum/Tractor/wiki/Test-Summary). This is a bit sparse at this point as it's auto created and not all the code for building the documentation is in place yet. 
 
 Links for getting started:
 
