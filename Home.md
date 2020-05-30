@@ -1,7 +1,15 @@
 ## Overview
 Tractor is an application that drives test equipment with tests you specify. The help at this point is a bit sparse--the application is currently pre-1.0, but getting very close to release. However, many are using it in factory settings every day to test products, including QuantAsylum: Your QA401 and many of our other products are 100% tested with Tractor before they leave our facility. 
 
-The list of tests and parameter descriptions are located [here](https://github.com/QuantAsylum/Tractor/wiki/Test-Summary). This is a bit sparse at this point as it's auto created and not all the code for building the documentation is in place yet. 
+The list of tests and parameter descriptions are located [here](https://github.com/QuantAsylum/Tractor/wiki/Test-Summary). 
+
+## Getting Started
+
+To build a test, you first create a Test Plan. This can be done using the File-New Test Plan menu option. This will create a default settings file with a new unique Product ID. Additional details about the test plan can be specified in the Settings menu.
+
+With a Test Plan set up, you can then add tests to that test plan. The list of tests that can be added is located [here](https://github.com/QuantAsylum/Tractor/wiki/Test-Summary). 
+
+Test Plans are saved as files with a .tractor_tp file extension. If you associate Tractor with the .tractor_tp test extension, then you can click on a .tractor_tp file it will open in Tractor. 
 
 ## Tractor Settings
 The settings screen is shown below:
