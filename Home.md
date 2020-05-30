@@ -20,6 +20,25 @@ This can be changed later.
 ### Common Settings
 The common settings are settings that you will always need across all configurations. The Session can be a text string of whatever you wish. This could be blank, or it could be a note that say "Production run of March 13 of 1000 units with Karen's feedback bias change." This note will be reflected in the various logs, so if needed then set it to something that makes sense for your organizations work flow.
 
+The Product ID is a unique ID that is the basis for defining your product. Every database query you do will be against a specified Product ID. If you are using the QuantAsylum Cloud Database, then understand that anyone that knows this product ID can query the Cloud Database for performance metrics. If you lose the product ID, it's no longer possible to query the Cloud Database.
+
+There are buttons to generate a new Product ID, save the Product ID or load a Product ID.
+
+### Logging Options
+There are three logging options. The first allows to you use a CSV log that is stored locally on your machine. This is a simple file format that will allow easy analysis of key measurements in Excel. The application will generate a test failure if you have specified to use the CSV log AND the CSV log cannot be written to. If you open the CSV log in a program such as Notepad, then it will be locked against further writes resulting in a failure. If you are seeing CSV write failures, make sure the log isn't open in another program. You can check for errors and exceptions using the Tools->Open Program Log menu item from the main screen.That will use your default system application for viewing CSV files.
+
+The Audit DB Logging tab appears as follows:
+
+![image](https://user-images.githubusercontent.com/27789827/83335106-44e9fe80-a25f-11ea-9136-d3526d19c5de.png)
+
+The Audit DB is also known as the Cloud Database. This is a remote, free, database that you can use to backup your measurements if required by insurance, ISO certifications or other policy decisions. To use the Cloud Database, just click the Use Database checkbox, enter your email, and then press the Test Connection button. You should get confirmation that the Cloud Database is functioning. From that point on, measurements made for this Test Plan will be automatically save to the cloud if you have an internet connection present. 
+
+The MS SQL tab appears as follows:
+
+![image](https://user-images.githubusercontent.com/27789827/83335184-bcb82900-a25f-11ea-9ba3-1c342684779f.png)
+
+If you opt to use a SQL database, you must specify the database connection string. The person that administers your database can tell you what this string will be. From this tab, you can also test your database connection, create a new database and delete a database. Generally, deleting a database will fail because SQL server cannot delete databases that are connected. So, you must first drop the database in SQL Server Management and then you can delete from the management tool or from the application.
+
 ## Additional Links
 The links below are detailed walk-throughs using Tractor. Some of the links might be referencing older versions of Tractor:
 
