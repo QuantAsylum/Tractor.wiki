@@ -2,7 +2,7 @@ Tests are named in a way that can quickly convey what they test is doing, and wh
 
 The first part of the test name indicates the measurement that will be made. In the case above, the test will do an efficiency measurements or a THD measurement. 
 
-Next, you'll see a letter following the measurement. The letter 'A' indicates the first 'flavor' of the indicated measurement. Most tests only have an 'A' flavor. But there is a ```THDA03``` and ```THDB03``` test. The A flavor measures the THD at a given frequency at and amplitude. The B flavor of this test does the same, but also reports power level. The measured power level isn't a pass/fail criteria, but it is reported in the test summary so that the engineer can quickly understand the power levels achieved in the test. 
+Next, you'll see a letter following the measurement. The letter 'A' indicates the first 'flavor' of the indicated measurement. Most tests only have an 'A' flavor. But there is a ```THDA03``` and ```THDB03``` test. The 'A' flavor measures the THD at a given frequency at and amplitude. The 'B' flavor of this test does the same, but also reports power level. The measured power level isn't a pass/fail criteria, but it is reported in the test summary so that the engineer can quickly understand the power levels achieved in the test. 
 
 Finally, you'll see all tests end in a two digit number. This is a bitmask that signifies the equipment required to perform the test. 
 
