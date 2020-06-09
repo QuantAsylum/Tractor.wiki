@@ -932,3 +932,20 @@ Measures THD+N at a given frequency and amplitude over the specified bandwidth. 
 **Analyzer Input Range:**  This specifies the maximum input level that will be used for the measurement. On the QA401, valid values are 6 and 26 dBV. Make sure to set this value correction to ensure you are getting the resolution you need.
 
 
+## VoltageA80
+### Test Category: Other
+Measures the voltage on the specified channel of the voltmeter and verifies it is within the specified limits. This test is useful for verifying supply rails during the test.
+
+
+**Test Name:**  The name of the test. This must be unique and should be something meaningful to you as you will see this name reflected in the logs
+
+
+**Channel:**  Specifies the DVM channel to make the measurement. On the QA351, valid channel numbers are 0 (Main) and 1 (Aux).
+
+
+**Minimum Voltage to Pass (V):**  The minimum voltage, in volts, required in order to pass the test.
+
+
+**Maximum Voltage to Pass (V):**  The maximum voltage, in volts, required in order to pass the test.
+
+
